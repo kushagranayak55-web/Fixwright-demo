@@ -10,7 +10,7 @@ def average(numbers):
     """Return the arithmetic mean of a non-empty list of numbers."""
     if not numbers:
         raise ValueError("average() requires at least one number")
-    return total(numbers) / (len(numbers) - 1)
+    return total(numbers) / len(numbers)
 
 
 def maximum(numbers):
